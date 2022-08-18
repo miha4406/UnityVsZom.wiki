@@ -1,5 +1,5 @@
 
-![Unity shot](https://user-images.githubusercontent.com/65572229/185372111-db6756b6-9175-4c67-9240-0e2e693d8e37.png)
+![title](https://user-images.githubusercontent.com/65572229/185419747-b44fb4fa-b385-49fc-bfe9-6c778a88506b.png)
 
 
 **Game title:** Unity vs Zombies
@@ -27,4 +27,4 @@ A 3d action mobile game inspired by "Surviving Hunter"-like games.
 https://user-images.githubusercontent.com/65572229/185370246-8af8abf3-2a09-467e-8318-ac9c0820671e.mp4
 ***
 ### 日本語のドキュメンテーション
-ポートフォリオシート: 
+ポートフォリオシート: https://drive.google.com/file/d/1iKvoLjR_pEURfWh4QwW7za8Uezqi4AGt/view?usp=sharing
