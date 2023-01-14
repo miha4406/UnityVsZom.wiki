@@ -16,7 +16,7 @@
 
 ***
 ### Game summary:
-A 3d action mobile game inspired by "Surviving Hunter"-like games.
+A 3d action mobile game inspired by "Vampire Survivors"-like games.
 ### Game features:
 1. The game uses auto-attack mechanics with primary or secondary weapons. Secondary weapons are dropped by uncommon enemies and can be switched on/off using buttons. Watch for ammo usage!
 2. Bullets get damage equal to the one they did to the enemy. Bullets' hit causes knockback.
@@ -27,4 +27,4 @@ A 3d action mobile game inspired by "Surviving Hunter"-like games.
 https://user-images.githubusercontent.com/65572229/185370246-8af8abf3-2a09-467e-8318-ac9c0820671e.mp4
 ***
 ### 日本語のドキュメンテーション
-ポートフォリオシート: https://drive.google.com/file/d/1iKvoLjR_pEURfWh4QwW7za8Uezqi4AGt/view?usp=sharing
+ポートフォリオシート: [Unity vs Zombies.pdf](https://github.com/miha4406/UnityVsZom/files/10416275/Unity.vs.Zombies.pdf)
